@@ -1,0 +1,24 @@
+# Expense Tracker
+
+A basic, easy-to-use expense tracker for everyone. **No login, no backend, no setup required** — all data is saved locally in your browser's `localStorage`.
+
+## Features
+
+- Add, edit, and delete **income** and **expenses**
+- Track **Balance**, **Total Income**, and **Total Expenses**
+- View **Spending by Category** breakdown with percentage bars
+- Filter by **month** (or view all months), **type**, **category**, and **search**
+- Switch between **Light Mode** and **Dark Mode** (saved automatically)
+- Switch currency (`INR`, `USD`, `EUR`, `GBP`)
+- **Export CSV** (safe against spreadsheet formula injection)
+- **Clear All** option
+
+## How to Use
+
+Open [index.html](index.html) directly in any web browser (Chrome, Edge, Firefox, Safari).
+
+## Files
+
+- `index.html` — Page layout
+- `styles.css` — Clean responsive styling
+- `app.js` — Transaction logic, `localStorage` persistence, filtering, and CSV export
